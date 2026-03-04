@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Kanit', sans-serif;
+    @apply bg-slate-50 text-slate-900;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/80 backdrop-blur-md border border-slate-200 shadow-sm;
+  }
+}
+
+.card-hover {
+  @apply transition-all duration-200 hover:shadow-lg hover:border-blue-400/50 hover:-translate-y-1;
+}
+
+.btn-primary {
+  @apply px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-all shadow-md hover:shadow-blue-200;
+}
+
+.btn-outline {
+  @apply px-6 py-2.5 border border-slate-300 hover:border-blue-500 hover:text-blue-600 font-medium rounded-lg transition-all;
+}
